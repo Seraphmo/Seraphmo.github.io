@@ -1,0 +1,44 @@
+html {  
+    color:#34c300; 
+    font-family: 'franklin gothic medium', 'arial', sans-serif;
+     font-size: 80px;
+    /* put all properties in html that you want all tags to have*/
+    
+}
+body {
+    /* Sets your specific GIF as the background */
+    background-image: url('bg.gif');
+
+    /* Scales the GIF to perfectly fill the entire screen */
+    background-size: cover;
+
+    /* Centers the animation on the page */
+    background-position: center center;
+
+    /* Stops the GIF from repeating if the page stretches */
+    background-repeat: repeat;
+
+    /* Ensures the background spans the full height of the browser window */
+    min-height: 100vh;
+    margin: 0;
+
+    /* Optional: A dark fallback background color while your GIF loads */
+    background-color: #121212; 
+}
+p{
+        font-family: 'franklin gothic medium', 'arial', sans-serif;
+     font-size: 15px;
+}
+a:link {
+    color:#34c300;
+}
+a:visited {
+    color:#34c300;
+}
+a:active {
+       color:#34c300;
+}
+a:hover {
+        color:#001dd7;
+;
+}
